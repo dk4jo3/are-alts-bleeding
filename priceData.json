@@ -1,33 +1,33 @@
 {
     "1H": {
-        "btc": 0.14,
-        "alt_mean": 0.26,
-        "alt_median": 0.03
+        "btc": -0.27,
+        "alt_mean": -0.25,
+        "alt_median": -0.09
     },
     "24H": {
-        "btc": -3.1,
-        "alt_mean": -0.91,
-        "alt_median": -0.21
+        "btc": -0.28,
+        "alt_mean": 1.34,
+        "alt_median": 0.27
     },
     "7D": {
-        "btc": -1.66,
-        "alt_mean": -0.45,
-        "alt_median": -0.06
+        "btc": -0.71,
+        "alt_mean": 0.91,
+        "alt_median": -0.02
     },
     "30D": {
-        "btc": -16.99,
-        "alt_mean": -3.29,
-        "alt_median": -1.53
+        "btc": -17.61,
+        "alt_mean": -2.99,
+        "alt_median": -1.56
     },
     "200D": {
-        "btc": -24.48,
-        "alt_mean": -1.97,
-        "alt_median": -0.14
+        "btc": -26.65,
+        "alt_mean": -3.55,
+        "alt_median": -0.09
     },
     "1Y": {
-        "btc": -43.59,
+        "btc": -44.46,
         "alt_mean": -14.11,
-        "alt_median": -10.43
+        "alt_median": -16.28
     },
-    "time": "Jan 01 2027 11:58:45"
+    "time": "Jan 01 2027 19:29:38"
 }
